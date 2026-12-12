@@ -2,8 +2,8 @@
 
 import { AnimatedContent, ClickSpark, FlexCarousel, Folder, LogoLoop, ParticleText } from '@/components/bits';
 import { useEffect, useState } from 'react';
-import { ArrowRight, Check, Mail, MousePointerClick, X } from 'lucide-react';
-import { CONTACT_HREF, DOCS, MILESTONES, PHASES, PORTFOLIO_NAMES, PROJECTS, STACK_NAMES, TEAM, type Project } from '@/lib/content';
+import { ArrowRight, Check, ExternalLink, Mail, MousePointerClick, X } from 'lucide-react';
+import { CONTACT_HREF, DEMO_URL, DOCS, MILESTONES, PHASES, PORTFOLIO_NAMES, PROJECTS, STACK_NAMES, TEAM, type Project } from '@/lib/content';
 import { useInView } from './useInView';
 
 
@@ -48,6 +48,9 @@ function ProjectDetail({ p }: { p: Project }) {
           <span className="rounded-full bg-[#e8282b] px-3 py-1 text-[12px] font-semibold">{p.status}</span>
           {p.stack.map((s) => <span key={s} className="rounded-full border border-white/12 px-3 py-1 text-[12px] text-[#c4c4cc]">{s}</span>)}
         </div>
+        {p.slug === 'gcci' && (
+          <a href={DEMO_URL} target="_blank" rel="noreferrer" className="btn btn-primary mt-7">Open the live demo <ExternalLink className="size-4" /></a>
+        )}
       </div>
     </div>
   );

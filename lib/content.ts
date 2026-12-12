@@ -3,7 +3,7 @@
 
 // Set NEXT_PUBLIC_CONTACT_HREF to e.g. mailto:you@bugchase.com or a WhatsApp link when deploying.
 export const CONTACT_HREF = process.env.NEXT_PUBLIC_CONTACT_HREF ?? '#package';
-export const DEMO_URL = process.env.NEXT_PUBLIC_DEMO_URL ?? 'http://localhost:3100';
+export const DEMO_URL = process.env.NEXT_PUBLIC_DEMO_URL ?? 'https://gcci-demo-psi.vercel.app/website';
 
 export const SECTIONS = [
   { id: 'top', label: 'Intro' },

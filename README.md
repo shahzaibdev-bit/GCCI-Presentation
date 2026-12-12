@@ -63,7 +63,7 @@ Open <http://localhost:3200>.
 
 | Variable | Used for | Default |
 |---|---|---|
-| `NEXT_PUBLIC_DEMO_URL` | The "Open the live demo" button: the hosted URL of the GCCI ERP demo | `http://localhost:3100` |
+| `NEXT_PUBLIC_DEMO_URL` | The "Open the live demo" button: the hosted URL of the GCCI ERP demo | `https://gcci-demo-psi.vercel.app/website` |
 | `NEXT_PUBLIC_CONTACT_HREF` | The "Approve discovery" button, e.g. `mailto:…` or a WhatsApp link | Scrolls to the discovery package |
 
 3. Deploy. Pushes to `main` redeploy automatically.
